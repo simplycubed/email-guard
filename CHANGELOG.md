@@ -9,6 +9,11 @@ config change.
 
 ## [Unreleased]
 
+## [0.1.2] - 2026-11-30
+
+No library changes. `src/` is byte-identical to 0.1.1, so there is no migration. This release
+records the dev toolchain that now builds the package.
+
 ### Changed
 
 - Dev-only: the build compiler is now TypeScript 7.0.2, installed side by side with the TypeScript
@@ -17,6 +22,10 @@ config change.
   declarations are byte-identical to those TypeScript 5.9.3 produced, verified by diffing against
   the published 0.1.1 tarball. A consumer typechecks cleanly on TypeScript 5.9.3, 6.0.3 and 7.0.2
   with `skipLibCheck` off, so no consumer needs to pin anything.
+- Dev-only: eslint and `@eslint/js` 10, vitest and `@vitest/coverage-v8` 5.1.2,
+  `@cloudflare/workers-types` 5, `@types/node` 26, prettier 3.10.1, globals 17.14.0 and
+  typescript-eslint 8.74.0. None of these are runtime dependencies. The package still ships only
+  `dist/` and `src/`.
 
 ## [0.1.1] - 2026-11-21
 
