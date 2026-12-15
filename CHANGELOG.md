@@ -9,6 +9,19 @@ config change.
 
 ## [Unreleased]
 
+## [0.1.3] - 2026-12-15
+
+No library changes. `src/` is byte-identical to 0.1.2, so there is no migration. This release
+records the dev-dependency and CI pin updates since 0.1.2.
+
+### Changed
+
+- Dev-only: eslint 10.16.0, typescript-eslint 8.75.0, `@cloudflare/workers-types` 5.20261208.1,
+  globals 17.15.0, and prettier 3.10.2. The eslint bump moves the dev tree from `cross-spawn`
+  7.0.6 to 7.1.2 and `minimatch` 11.0.9 to 11.0.12. None of these are runtime dependencies. The
+  package still ships only `dist/` and `src/`.
+- CI-only: `actions/setup-node` is pinned at v7.2.0 and `github/codeql-action` at v4.39.6.
+
 ## [0.1.2] - 2026-11-30
 
 No library changes. `src/` is byte-identical to 0.1.1, so there is no migration. This release
